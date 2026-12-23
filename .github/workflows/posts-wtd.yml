@@ -1,6 +1,6 @@
 name: Nightly posts week-to-date (Posting Volume dashboard)
 
-# Feeds the Posting Volume dashboard (acostapabloEC/epg-posts-dashboard) with post counts for
+# Feeds the Posting Volume dashboard (EliteSoftwareUser/epg-posts-dashboard) with post counts for
 # Instagram, YouTube and Facebook: the previous complete week (final numbers) + this week so far.
 # Runs ~11pm US Eastern so today's posts are in by tomorrow morning.
 #
@@ -42,7 +42,7 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: acostapabloEC/epg-posts-dashboard
+          repository: EliteSoftwareUser/epg-posts-dashboard
           ssh-key: ${{ secrets.POSTS_DEPLOY_KEY }}
           path: posts
 
@@ -91,8 +91,8 @@ jobs:
         if: ${{ !inputs.dry_run }}
         run: |
           cd posts
-          git config user.name "Pablo Acosta"
-          git config user.email "pabloacosta@eliteconsultingpartners.com"
+          git config user.name "EliteSoftwareUser"
+          git config user.email "372488224+EliteSoftwareUser@users.noreply.github.com"  # private repo on Vercel Hobby: author must be the Vercel-linked GitHub user
           if git diff --quiet; then echo "No changes."; exit 0; fi
           git add src/posts-data.json
           git commit -m "Data: nightly posts week-to-date ($(date -u +%F))"
