@@ -58,6 +58,7 @@ const weeklyData = [
   { week: "Nov 30", engagements: 72, impressions: 9425, posts: 7, followers: 38, membersReached: 3523 },
   { week: "Dec 07", engagements: 310, impressions: 63394, posts: 9, followers: 110, membersReached: 40145 },
   { week: "Dec 14", engagements: 378, impressions: 141087, posts: 8, followers: 176, membersReached: 86341 },
+  { week: "Dec 21", engagements: 549, impressions: 191765, posts: 10, followers: 194, membersReached: 112485 },
 ];
 
 const monthlyData = [
@@ -72,18 +73,18 @@ const monthlyData = [
   { month: "Sep",  engagements: 373, goal: 700 },
   { month: "Oct",  engagements: 270, goal: 700 },
   { month: "Nov", engagements: 365, goal: 700 },
-  { month: "Dec", engagements: 688, goal: 700 },
+  { month: "Dec", engagements: 1237, goal: 700 },
 ];
 
 const topPosts = [
-  { date: "Dec 15", engagements: 173, impressions: 79930, format: "Status", preview: "" },
-  { date: "Dec 20", engagements: 52, impressions: 15232, format: "Status", preview: "" },
-  { date: "Dec 14", engagements: 24, impressions: 20390, format: "Status", preview: "" },
+  { date: "Dec 24", engagements: 98, impressions: 14246, format: "Status", preview: "" },
+  { date: "Dec 26", engagements: 95, impressions: 37416, format: "Status", preview: "" },
+  { date: "Dec 23", engagements: 67, impressions: 26863, format: "Status", preview: "" },
 ];
 
 // ── Derived from data arrays — update by editing weeklyData / monthlyData ──
 const DATA_YEAR      = 2026;
-const TOTAL_FOLLOWERS = 13927;
+const TOTAL_FOLLOWERS = 14014;
 const MONTHLY_GOALS  = { Jan:750, Feb:750, Mar:750, Apr:750, May:700, Jun:800, Jul:700, Aug:700, Sep:700, Oct:700, Nov:700 };
 const MONTH_NAMES    = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 
